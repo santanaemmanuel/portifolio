@@ -110,7 +110,9 @@ figure{
     width: 50%;
     height: 100%;
     display: flex;
+    flex-direction: column;
     align-items: center;
+    align-self: center; 
     justify-content: center;
 }
 
@@ -119,7 +121,7 @@ p {
     vertical-align: top;
     margin-right: 10%;
     font-size: large;
-    
+    text-align: justify;
 }
 
 
