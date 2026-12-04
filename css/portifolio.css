@@ -1,0 +1,73 @@
+.portifolio-container {
+    flex: 1;
+    margin: 0 auto;
+    padding: 24px;
+    background-image: url("../images/bike-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background-image: url(https://i.pinimg.com/736x/4f/8d/31/4f8d3138f9c6214cec2b780f1a647fff.jpg);
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #483321;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    padding-bottom: 20px;
+    margin: 50px;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card p, .project-card h3 {
+    padding: 0 20px;
+    margin: 8px 0;
+}
+
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card-link a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.card-image {
+    padding-top: 15px;
+    height: 150px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.label {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.project-card h3 {
+    font-size: 1.35rem;
+    color: #111827;
+}
+
+.project-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #374151;
+}
